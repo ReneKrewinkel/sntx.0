@@ -1,21 +1,6 @@
 <img src='assets/dark-mode.png#gh-dark-mode-only' alt='sntx.0'/>
 <img src='assets/light-mode.png#gh-light-mode-only' alt='sntx.0'/>
 
-# **Programming without the plumbing.**
-
-Software development has become increasingly complicated. Somewhere between frameworks, dependencies, abstractions and infrastructure, we started spending more time making things work together than solving the problems we set out to solve.
-
-**_sntx.0_** takes a different approach.
-
-A strongly typed, data-oriented programming language that makes common operations native. Working with APIs, databases, files, agents or knowledge bases shouldn't require an ecosystem of dependencies. It should simply be part of the language.
-
-The intention is not to make programming simplistic, but to make simplicity a property of programming.
-
-**Abstract complexity. Not control.**
-
-## **The three fundamentals**
-
-
 
 ## **The principles**
 
