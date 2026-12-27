@@ -16,6 +16,11 @@
 
 **06 /// Less, but better.** A language should be defined as much by what it deliberately leaves out as by what it includes.
 
-## Install the VS Code extension
+## Documentation
 
-For this release only a vscode extension is available. Download it the 
+Official documentation is still a Work-in-progress, but available at https://sntx.0.krewinkel.studio
+
+## VS Code extension
+
+- Find the VS Code extension @  [here](./ide/sntx0-0.1.0.vsix.zip)  
+- Install:  `code --install-extension sntx0-0.1.0.vsix.zip`
