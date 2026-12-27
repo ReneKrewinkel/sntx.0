@@ -16,3 +16,6 @@
 
 **06 /// Less, but better.** A language should be defined as much by what it deliberately leaves out as by what it includes.
 
+## Install the VS Code extension
+
+For this release only a vscode extension is available. Download it the 
