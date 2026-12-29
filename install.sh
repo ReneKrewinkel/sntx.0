@@ -49,6 +49,8 @@ case "$os" in
         ;;
 esac
 
+printf 'Detected platform: %s\n' "$platform"
+
 if [ -z "${HOME:-}" ]; then
     echo 'sntx0: HOME is not set; set SNTX0_INSTALL_DIR to choose an install directory' >&2
     exit 1
@@ -73,10 +75,12 @@ trap 'exit 1' HUP INT TERM
 
 cli_asset="sntx0-$platform$executable_suffix"
 lsp_asset="sntx0-lsp-$platform$executable_suffix"
-curl --fail --location --silent --show-error \
+printf 'Downloading %s...\n' "$cli_asset"
+curl --fail --location --show-error --progress-bar \
     "$RELEASE_BASE/$cli_asset" \
     --output "$temporary_dir/$cli_asset"
-curl --fail --location --silent --show-error \
+printf 'Downloading %s...\n' "$lsp_asset"
+curl --fail --location --show-error --progress-bar \
     "$RELEASE_BASE/$lsp_asset" \
     --output "$temporary_dir/$lsp_asset"
 
@@ -86,6 +90,7 @@ if [ ! -s "$temporary_dir/$cli_asset" ] || [ ! -s "$temporary_dir/$lsp_asset" ];
 fi
 
 mkdir -p "$install_dir"
+printf 'Installing CLI and language server to %s...\n' "$install_dir"
 install -m 755 "$temporary_dir/$cli_asset" "$install_dir/sntx0$executable_suffix"
 install -m 755 "$temporary_dir/$lsp_asset" "$install_dir/sntx0-lsp$executable_suffix"
 
