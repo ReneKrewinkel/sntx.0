@@ -20,6 +20,16 @@
 
 Official documentation is still a Work-in-progress, but available at https://sntx.0.krewinkel.studio
 
+## Install the latest CLI and language server
+
+On macOS, Linux, or Windows in Git Bash, run:
+
+```sh
+curl -fsSL https://sntx.0.krewinkel.studio/install.sh | sh
+```
+
+The installer detects the platform and installs both `sntx0` and `sntx0-lsp` into `~/.local/bin`. Set `SNTX0_INSTALL_DIR` to use another directory.
+
 ## VS Code extension
 
 - Find the VS Code extension @  [here](./ide/sntx0-0.1.0.vsix.zip)  
