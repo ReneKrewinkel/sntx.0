@@ -32,5 +32,5 @@ The installer detects the platform and installs both `sntx0` and `sntx0-lsp` int
 
 ## VS Code extension
 
-- Find the VS Code extension @  [here](./ide/sntx0-0.1.0.vsix.zip)  
+- Find the VS Code extension @  [here](ide/sntx0-0.1.0.vsix.zip)  
 - Install:  `code --install-extension sntx0-0.1.0.vsix.zip`
